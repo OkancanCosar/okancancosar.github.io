@@ -72,6 +72,7 @@ const cvData = {
   tr: {
     title: "Kıdemli React Native Geliştirici | iOS & Android Mobil Mühendisi",
     location: "İzmir, Türkiye",
+    focus: "Performanslı ve crash-free uygulamalar, Native Modules entegrasyonları, CI/CD & OTA",
     summary:
       "8+ yıllık mobil uygulama geliştirme deneyimine sahip; React Native, TypeScript ve JavaScript ile çoklu platform (iOS & Android) uygulamalar geliştiren Kıdemli React Native Geliştirici. Native Modüller (Swift/Kotlin) ile Android Auto, Apple CarPlay, iOS Live Activity entegrasyonları ile CI/CD ve OTA yayın süreçlerini yönetmektedir.",
     labels: {
@@ -168,6 +169,7 @@ const cvData = {
   en: {
     title: "Senior React Native Developer | iOS & Android Mobile Engineer",
     location: "Izmir, Turkey",
+    focus: "High-performance & crash-free apps, Native Modules integrations, CI/CD & OTA",
     summary:
       "Senior React Native Developer with 8+ years of mobile development experience building cross-platform (iOS & Android) apps with React Native & TypeScript. Experienced in reusable Component Architecture, modern State Management (Zustand, Redux, TanStack Query), deep Native Modules (Swift/Kotlin) including Android Auto, Apple CarPlay, and iOS Live Activity, plus CI/CD and OTA release pipelines.",
     labels: {
@@ -376,6 +378,7 @@ function buildCardLines(lang, showAll) {
     `${c.bold(c.white(common.name))}  ${c.gray("•")}  ${c.brightGreen(data.location)}`
   );
   pushWrapped(data.title, "", c.brightCyan);
+  pushWrapped(data.focus, c.yellow(lang === "tr" ? "Odak: " : "Focus: "), c.dim);
   lines.push("---");
 
   // Summary (in --all mode)

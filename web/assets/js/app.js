@@ -63,6 +63,7 @@ const cvData = {
   tr: {
     title: "Kıdemli React Native Geliştirici | iOS & Android Mobil Mühendisi",
     location: "İzmir, Türkiye",
+    focus: "Performanslı ve crash-free uygulamalar, Native Modules entegrasyonları, CI/CD & OTA",
     summary:
       "8+ yıllık mobil uygulama geliştirme deneyimine sahip; React Native, TypeScript ve JavaScript ile çoklu platform (iOS ve Android) uygulamalar geliştiren Kıdemli React Native Geliştirici. Yeniden kullanılabilir bileşen mimarisi (Component Architecture), modern durum yönetimi (Zustand, Redux, TanStack Query / React Query), asenkron veri akışları, RESTful API entegrasyonları ile mobil uygulama performans optimizasyonu, hata ayıklama (Debugging/Profiling) ve kararlılık süreçlerinde uçtan uca deneyime sahibim. Native Modüller (Swift/Kotlin) aracılığıyla derin platform entegrasyonları (Android Auto, Apple CarPlay, iOS Live Activity) ile CI/CD ve Over-The-Air (OTA) yayın süreçlerini yönetmekteyim.",
     skillLabels: {
@@ -266,6 +267,7 @@ const cvData = {
   en: {
     title: "Senior React Native Developer | iOS & Android Mobile Engineer",
     location: "Izmir, Turkey",
+    focus: "High-performance & crash-free apps, Native Modules integrations, CI/CD & OTA",
     summary:
       "Senior React Native Developer with 8+ years of mobile application development experience building cross-platform (iOS and Android) applications with React Native, TypeScript, and JavaScript. End-to-end expertise in reusable Component Architecture, modern State Management (Zustand, Redux, TanStack Query / React Query), asynchronous data flows, RESTful API integrations, mobile performance optimization, debugging/profiling, and app stability. Experienced in deep platform integrations via Native Modules (Swift/Kotlin)—including Android Auto, Apple CarPlay, and iOS Live Activity—as well as CI/CD and Over-The-Air (OTA) release processes.",
     skillLabels: {
@@ -690,7 +692,7 @@ function buildEntryHtml(entry, idx) {
               <div style="color: var(--accent); font-weight: 600; font-size: 13px; margin-top: 2px;">${data.title}</div>
               <div class="kv-grid">
                 <div><span class="kv-label">${state.lang === 'tr' ? 'Konum:' : 'Location:'}</span> <span class="kv-val">${data.location}</span></div>
-                <div><span class="kv-label">${state.lang === 'tr' ? 'Odak:' : 'Focus:'}</span> <span class="kv-val">Native Modules, CarPlay, CI/CD &amp; OTA</span></div>
+                <div><span class="kv-label">${state.lang === 'tr' ? 'Odak:' : 'Focus:'}</span> <span class="kv-val">${data.focus}</span></div>
                 <div><span class="kv-label">${state.lang === 'tr' ? 'Eğitim:' : 'Education:'}</span> <span class="kv-val">${data.education.school}</span></div>
               </div>
             </div>

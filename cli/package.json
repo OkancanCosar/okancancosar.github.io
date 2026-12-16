@@ -1,6 +1,6 @@
 {
   "name": "okancancosar",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Zero-dependency terminal business card & CLI resume for Okancan Coşar (Senior React Native Developer)",
   "bin": {
     "okancancosar": "bin/index.js"
