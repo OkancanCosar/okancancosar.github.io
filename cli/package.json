@@ -31,13 +31,13 @@
     "url": "https://github.com/okancancosar"
   },
   "license": "MIT",
-  "homepage": "https://github.com/okancancosar/portfolio#readme",
+  "homepage": "https://okancancosar.github.io/",
   "bugs": {
-    "url": "https://github.com/okancancosar/portfolio/issues"
+    "url": "https://github.com/okancancosar/okancancosar.github.io/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/okancancosar/portfolio.git",
+    "url": "git+https://github.com/okancancosar/okancancosar.github.io.git",
     "directory": "cli"
   },
   "engines": {
