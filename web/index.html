@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>okancancosar — Okancan Coşar | Senior React Native Developer</title>
+
+  <!-- Local Fonts & Styles -->
+  <link rel="stylesheet" href="assets/fonts/fonts.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP STICKY HEADER -->
+    <header class="top-header">
+      <div class="brand-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span><span class="brand-accent">npx</span> okancancosar@latest</span>
+      </div>
+
+      <div class="header-controls">
+        <!-- View Mode Segmented Switch -->
+        <div class="segmented" role="group" aria-label="View Mode">
+          <button id="btn-mode-cli" class="active" onclick="setMode('cli')">&gt;_ CLI</button>
+          <button id="btn-mode-gui" onclick="setMode('gui')">GUI</button>
+        </div>
+
+        <!-- Language Segmented Switch -->
+        <div class="segmented" role="group" aria-label="Language">
+          <button id="btn-lang-tr" class="active" onclick="setLanguage('tr')">TR</button>
+          <button id="btn-lang-en" onclick="setLanguage('en')">EN</button>
+        </div>
+
+        <!-- Theme Switch (Dark / Light) -->
+        <button id="btn-theme" class="icon-btn" onclick="toggleTheme()" aria-label="Toggle Theme">
+          <span id="theme-icon"></span>
+          <span id="theme-label">Dark</span>
+        </button>
+
+        <!-- Print / PDF -->
+        <button id="btn-print" class="icon-btn" onclick="window.print()" aria-label="PDF / Print" title="PDF / Yazdır">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2M6 14h12v8H6v-8z"/>
+          </svg>
+          <span id="print-label">PDF / Yazdır</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- CLI MODE VIEW                                                         -->
+    <!-- ===================================================================== -->
+    <main id="view-cli" class="cli-layout">
+      <!-- LEFT: INTERACTIVE TERMINAL -->
+      <section class="terminal-card">
+        <div class="terminal-chrome">
+          <div class="window-dots" aria-hidden="true">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+          </div>
+          <div class="terminal-path">~/okancancosar — zsh</div>
+          <button id="btn-clear-term" class="clear-btn" onclick="runCommand('clear')">clear</button>
+        </div>
+
+        <div id="terminal-output" class="terminal-output" onclick="focusTerminalInput()"></div>
+
+        <!-- Pinned Quick Command Chips -->
+        <div id="chips-bar" class="chips-bar no-scrollbar"></div>
+
+        <!-- Interactive Prompt -->
+        <div class="prompt-bar">
+          <span class="prompt-user">okancan</span><span class="prompt-at">@</span><span class="prompt-host">rn-cli</span>
+          <span class="prompt-dir">~ %</span>
+          <input
+            id="terminal-input"
+            class="prompt-input"
+            type="text"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+          />
+          <button class="enter-btn" onclick="submitCurrentInput()">Enter ↵</button>
+        </div>
+      </section>
+
+      <!-- RIGHT: QUICK INSPECTOR SIDEBAR (DESKTOP ONLY) -->
+      <aside id="widget-panel" class="widget-card"></aside>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- GUI MODE VIEW (HR & EXECUTIVE FRIENDLY)                               -->
+    <!-- ===================================================================== -->
+    <main id="view-gui" class="gui-container hidden"></main>
+  </div>
+
+  <!-- ATS-FRIENDLY PRINT-ONLY VIEW -->
+  <div id="print-cv"></div>
+
+  <!-- TOAST CONTAINER -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

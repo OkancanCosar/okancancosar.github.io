@@ -1,0 +1,46 @@
+{
+  "name": "okancancosar",
+  "version": "1.0.1",
+  "description": "Zero-dependency terminal business card & CLI resume for Okancan Coşar (Senior React Native Developer)",
+  "bin": {
+    "okancancosar": "bin/index.js"
+  },
+  "files": [
+    "bin/",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node bin/index.js"
+  },
+  "keywords": [
+    "okancancosar",
+    "resume",
+    "cv",
+    "cli",
+    "npx",
+    "business-card",
+    "react-native",
+    "typescript",
+    "mobile-developer",
+    "ios",
+    "android"
+  ],
+  "author": {
+    "name": "Okancan Coşar",
+    "email": "okancancosar@gmail.com",
+    "url": "https://github.com/okancancosar"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/okancancosar/portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/okancancosar/portfolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/okancancosar/portfolio.git",
+    "directory": "cli"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
